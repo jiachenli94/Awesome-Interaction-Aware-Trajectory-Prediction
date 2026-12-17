@@ -97,6 +97,7 @@ Please consider citing our work if you found this repo useful:
 |           [TrajNet++](https://www.aicrowd.com/challenges/trajnet-a-trajectory-forecasting-challenge)            |           people           |         urban         |     camera     |
 |[Aschaffenburg Pose Dataset](https://doi.org/10.5281/zenodo.5724486)               |    cyclists / people    |           urban           |         camera         |
 |[Cyclist Top-View Dataset (CTV)](https://www.ifi-mec.tu-clausthal.de/ctv-dataset)               |    cyclists / people    |           urban           |         camera         |
+|[RoadData.AI Sidewalk Video Seen from the Street](https://huggingface.co/datasets/roaddata-ai/sidewalk-video-from-the-street)               |    people / cyclists / strollers / wheelchairs    |           urban sidewalks           |         camera (vehicle-mounted)         |
 
 ### Sport Players
 
